@@ -1,0 +1,345 @@
+{
+  "recordedAt": "2026-12-12T22:54:35.527Z",
+  "model": "gpt-5.4-mini",
+  "events": [
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "run",
+      "title": "Run started",
+      "detail": "Plan my trip using the travel brief.",
+      "at": "2026-12-12T22:54:17.864Z",
+      "seq": 5
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "context",
+      "title": "Trip context assembled",
+      "detail": "Marrakech → Casablanca → Rabat → Tangier · 2030-06-14 to 2030-06-20 · 1 traveler(s) · 3200 MAD · 0 relevant items. Protected: World Cup match in Casablanca, arrive by 17:00. Affected: none.",
+      "at": "2026-12-12T22:54:17.865Z",
+      "seq": 6
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "runtime",
+      "title": "OpenAI agent started",
+      "detail": "Model gpt-5.4-mini · SDK lifecycle event.",
+      "at": "2026-12-12T22:54:19.866Z",
+      "seq": 7
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "start",
+      "title": "set_trip_brief",
+      "detail": "Marrakech → Casablanca → Rabat → Tangier",
+      "at": "2026-12-12T22:54:22.177Z",
+      "seq": 8
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "tool",
+      "title": "set_trip_brief",
+      "detail": "Brief updated for 2030-06-14 through 2030-06-20.",
+      "at": "2026-12-12T22:54:22.178Z",
+      "ms": 1,
+      "seq": 9
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "start",
+      "title": "search_transport",
+      "detail": "Marrakech → Casablanca → Rabat → Tangier · 2030-06-14 to 2030-06-20",
+      "at": "2026-12-12T22:54:24.444Z",
+      "seq": 10
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "tool",
+      "title": "search_transport",
+      "detail": "12 available options. Morning train · 2030-06-16 · 120 MAD | Intercity coach · 2030-06-16 · 90 MAD | Afternoon train · 2030-06-16 · 180 MAD | Private transfer · 2030-06-16 · 2,370 MAD",
+      "at": "2026-12-12T22:54:24.445Z",
+      "source": "SIMULATED",
+      "ms": 1,
+      "seq": 11
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "start",
+      "title": "search_accommodation",
+      "detail": "Marrakech → Casablanca → Rabat → Tangier · 2030-06-14 to 2030-06-20",
+      "at": "2026-12-12T22:54:26.426Z",
+      "seq": 12
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "tool",
+      "title": "search_accommodation",
+      "detail": "12 available options. Medina courtyard riad · 2030-06-14 · 245 MAD | Medina guesthouse · 2030-06-14 · 155 MAD | Medina courtyard riad · 2030-06-15 · 245 MAD | Medina guesthouse · 2030-06-15 · 155 MAD",
+      "at": "2026-12-12T22:54:26.427Z",
+      "source": "SIMULATED",
+      "ms": 1,
+      "seq": 13
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "start",
+      "title": "search_local_experiences",
+      "detail": "Marrakech → Casablanca → Rabat → Tangier · 2030-06-14 to 2030-06-20",
+      "at": "2026-12-12T22:54:27.995Z",
+      "seq": 14
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "tool",
+      "title": "search_local_experiences",
+      "detail": "28 available options. Jemaa el-Fna · 2030-06-14 · 35 MAD | Bahia Palace quarter · 2030-06-14 · 25 MAD | Koutoubia gardens · 2030-06-14 · 0 MAD | Medina craft walk · 2030-06-14 · 45 MAD",
+      "at": "2026-12-12T22:54:27.998Z",
+      "source": "CURATED",
+      "ms": 3,
+      "seq": 15
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "start",
+      "title": "assemble_itinerary",
+      "detail": "Economy rooms",
+      "at": "2026-12-12T22:54:29.973Z",
+      "seq": 16
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "start",
+      "title": "propose_itinerary_change",
+      "detail": "15 selections · 0 removals",
+      "at": "2026-12-12T22:54:29.974Z",
+      "seq": 17
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "budget",
+      "title": "Budget calculated",
+      "detail": "1,849 MAD across 23 items.",
+      "at": "2026-12-12T22:54:29.980Z",
+      "seq": 18
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "validation",
+      "title": "Itinerary validated",
+      "detail": "Each item has a unique, matching catalog record. Protected commitments and daily meal allowances are included. Selected services are available in the demo catalog. Every route leg and overnight stay is covered. Activity times, transfers and protected arrival windows fit. 1,351 MAD remaining.",
+      "at": "2026-12-12T22:54:29.980Z",
+      "seq": 19
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "tool",
+      "title": "propose_itinerary_change",
+      "detail": "Valid proposal prepared.",
+      "at": "2026-12-12T22:54:29.980Z",
+      "ms": 6,
+      "seq": 20
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "tool",
+      "title": "assemble_itinerary",
+      "detail": "Feasible day-by-day proposal staged.",
+      "at": "2026-12-12T22:54:29.981Z",
+      "ms": 8,
+      "seq": 21
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "runtime_end",
+      "title": "SDK run finished",
+      "detail": "5 model responses · 15027 tokens reported.",
+      "at": "2026-12-12T22:54:29.987Z",
+      "ms": 10143,
+      "seq": 22
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "proposal",
+      "title": "Proposal ready",
+      "detail": "Create a budget-conscious Morocco itinerary for one traveler across Marrakech, Casablanca, Rabat, and Tangier, matching culture/architecture/food interests and preserving the protected World Cup match in Casablanca.",
+      "at": "2026-12-12T22:54:29.988Z",
+      "seq": 23
+    },
+    {
+      "run": "0b130b98-22b4-4e9a-9102-0aa69b1060e5",
+      "type": "complete",
+      "title": "Run completed",
+      "detail": "Waiting for human approval.",
+      "at": "2026-12-12T22:54:29.988Z",
+      "seq": 24
+    },
+    {
+      "run": "e297b439-e7ae-47e5-84c6-cf42a02cd6eb",
+      "type": "decision",
+      "title": "Itinerary approved",
+      "detail": "Committed trip version 1.",
+      "at": "2026-12-12T22:54:29.997Z",
+      "seq": 25
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "disruption",
+      "title": "Transport cancellation received",
+      "detail": "Morning train · Marrakech → Casablanca · 2030-06-16",
+      "at": "2026-12-12T22:54:29.999Z",
+      "source": "SIMULATED",
+      "seq": 26
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "run",
+      "title": "Run started",
+      "detail": "Recover from the canceled journey while preserving protected commitments.",
+      "at": "2026-12-12T22:54:29.999Z",
+      "seq": 27
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "context",
+      "title": "Trip context assembled",
+      "detail": "Marrakech → Casablanca → Rabat → Tangier · 2030-06-14 to 2030-06-20 · 1 traveler(s) · 3200 MAD · 4 relevant items. Protected: World Cup match in Casablanca, arrive by 17:00. Affected: 2030-06-16/Marrakech/Casablanca/day-rail.",
+      "at": "2026-12-12T22:54:30.001Z",
+      "seq": 28
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "runtime",
+      "title": "OpenAI agent started",
+      "detail": "Model gpt-5.4-mini · SDK lifecycle event.",
+      "at": "2026-12-12T22:54:30.011Z",
+      "seq": 29
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "start",
+      "title": "search_transport",
+      "detail": "Marrakech → Casablanca → Rabat → Tangier · 2030-06-14 to 2030-06-20",
+      "at": "2026-12-12T22:54:31.515Z",
+      "seq": 30
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "violation",
+      "title": "Intercity coach",
+      "detail": "Intercity coach conflicts with World Cup match on 2030-06-16. Venue arrival 19:20 misses 17:00 for World Cup match.",
+      "at": "2026-12-12T22:54:31.537Z",
+      "source": "SIMULATED",
+      "seq": 31
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "validation",
+      "title": "Afternoon train",
+      "detail": "Venue arrival 16:15 · feasible at 180 MAD.",
+      "at": "2026-12-12T22:54:31.537Z",
+      "source": "SIMULATED",
+      "seq": 32
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "violation",
+      "title": "Private transfer",
+      "detail": "899 MAD over the strict cap.",
+      "at": "2026-12-12T22:54:31.537Z",
+      "source": "SIMULATED",
+      "seq": 33
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "tool",
+      "title": "search_transport",
+      "detail": "11 available options. Intercity coach · 2030-06-16 · 90 MAD | Afternoon train · 2030-06-16 · 180 MAD | Private transfer · 2030-06-16 · 2,370 MAD | Morning train · 2030-06-18 · 82 MAD",
+      "at": "2026-12-12T22:54:31.538Z",
+      "source": "SIMULATED",
+      "ms": 23,
+      "seq": 34
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "start",
+      "title": "calculate_budget",
+      "detail": "1 selections",
+      "at": "2026-12-12T22:54:33.532Z",
+      "seq": 35
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "tool",
+      "title": "calculate_budget",
+      "detail": "1,909 MAD",
+      "at": "2026-12-12T22:54:33.534Z",
+      "ms": 2,
+      "seq": 36
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "start",
+      "title": "propose_itinerary_change",
+      "detail": "1 selections · 1 removals",
+      "at": "2026-12-12T22:54:35.511Z",
+      "seq": 37
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "budget",
+      "title": "Budget calculated",
+      "detail": "1,909 MAD across 23 items.",
+      "at": "2026-12-12T22:54:35.518Z",
+      "seq": 38
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "validation",
+      "title": "Itinerary validated",
+      "detail": "Each item has a unique, matching catalog record. Protected commitments and daily meal allowances are included. Selected services are available in the demo catalog. Every route leg and overnight stay is covered. Activity times, transfers and protected arrival windows fit. 1,291 MAD remaining. Unaffected days and commitments are preserved.",
+      "at": "2026-12-12T22:54:35.518Z",
+      "seq": 39
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "tool",
+      "title": "propose_itinerary_change",
+      "detail": "Valid proposal prepared.",
+      "at": "2026-12-12T22:54:35.518Z",
+      "ms": 8,
+      "seq": 40
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "runtime_end",
+      "title": "SDK run finished",
+      "detail": "3 model responses · 7505 tokens reported.",
+      "at": "2026-12-12T22:54:35.519Z",
+      "ms": 5509,
+      "seq": 41
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "proposal",
+      "title": "Proposal ready",
+      "detail": "Replace the canceled Marrakech→Casablanca train with the feasible afternoon train that arrives before the protected World Cup match arrival cutoff.",
+      "at": "2026-12-12T22:54:35.520Z",
+      "seq": 42
+    },
+    {
+      "run": "5fbbf5d7-93c8-4e7b-8335-60d4ec54cd69",
+      "type": "complete",
+      "title": "Run completed",
+      "detail": "Waiting for human approval.",
+      "at": "2026-12-12T22:54:35.520Z",
+      "seq": 43
+    },
+    {
+      "run": "41d212a1-d9d3-43e0-8783-f6130e0c91ce",
+      "type": "decision",
+      "title": "Itinerary approved",
+      "detail": "Committed trip version 2.",
+      "at": "2026-12-12T22:54:35.525Z",
+      "seq": 44
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "2528910": {
+    "title": "Tétouan",
+    "revision": 5420750,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Bab El Okla",
+        "hours": "Wed-Mon 10:00-18:00",
+        "price": "20 dirham",
+        "wikidata": "Q64956001",
+        "updated": "2023-01-17",
+        "lat": 35.570578,
+        "lng": -5.363517
+      },
+      {
+        "name": "Dar El Oddi Museum",
+        "hours": "Tue-Sun 10:00 – 18:30",
+        "price": "25 dirham",
+        "updated": "2023-01-27",
+        "lat": 35.570694,
+        "lng": -5.365299
+      },
+      {
+        "name": "Archaeological Museum of Tetouan",
+        "hours": "Wed-Mon 10:00–17:30",
+        "price": "10 dirham",
+        "wikidata": "Q16335733",
+        "updated": "2020-02-01"
+      },
+      {
+        "name": "Museum of Modern Art",
+        "hours": "Tue-Sat 09:30–13:00 and 14:00–17:00",
+        "price": "Free admission",
+        "wikidata": "Q51123550",
+        "updated": "2023-01-17",
+        "lat": 35.5664,
+        "lng": -5.3669
+      },
+      {
+        "name": "École des arts et métiers de Tétouan",
+        "hours": "Mon-Thu 08:30-16:30, Fri 08:30-11:30 and 15:00-18:00",
+        "price": "10 or 15 dirham",
+        "updated": "2016-02-28",
+        "lat": 35.5704778,
+        "lng": -5.3632762
+      }
+    ]
+  },
+  "2530335": {
+    "title": "Tangier",
+    "revision": 5432384,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "The American Legation Museum (TALM)",
+        "price": "20 dirham",
+        "wikidata": "Q468574",
+        "lat": 35.78391,
+        "lng": -5.81089
+      },
+      {
+        "name": "Hercules Caves",
+        "price": "10 dirham, but do not bother with an additional tour guide",
+        "wikidata": "Q12244393",
+        "updated": "2019-07-28"
+      }
+    ]
+  },
+  "2537881": {
+    "title": "Safi",
+    "revision": 5355811,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "National Museum of Ceramics",
+        "hours": "10:00-18:00, except Tue",
+        "updated": "2024-02-13",
+        "lat": 32.29694,
+        "lng": -9.23968
+      }
+    ]
+  },
+  "2538475": {
+    "title": "Rabat",
+    "revision": 5415477,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Kasbah of the Oudaias",
+        "price": "Free entrance",
+        "wikidata": "Q2569036",
+        "updated": "2018-02-21",
+        "lat": 34.0318,
+        "lng": -6.83582
+      },
+      {
+        "name": "Hassan Tower and the Royal Mausoleum",
+        "hours": "08:00–18:00",
+        "price": "Free",
+        "wikidata": "Q219028",
+        "updated": "2019-11-06",
+        "lat": 34.02331,
+        "lng": -6.82213
+      },
+      {
+        "name": "National Archaeological Museum",
+        "hours": "As of November 2019 closed for restoration",
+        "wikidata": "Q12238602",
+        "updated": "2019-11-06",
+        "lat": 34.0137874,
+        "lng": -6.8314952
+      },
+      {
+        "name": "Chellah",
+        "hours": "08:30–18:30",
+        "price": "70 dirham",
+        "wikidata": "Q2314811",
+        "updated": "2018-02-21",
+        "lat": 34.00682,
+        "lng": -6.82113
+      },
+      {
+        "name": "Bab er-Rouah",
+        "price": "Free",
+        "wikidata": "Q9163659",
+        "updated": "2023-06-10",
+        "lat": 34.012806,
+        "lng": -6.837639
+      },
+      {
+        "name": "Medina of Salé",
+        "price": "Free",
+        "wikidata": "Q58976317",
+        "updated": "2023-06-10",
+        "lat": 34.033056,
+        "lng": -6.820278
+      },
+      {
+        "name": "Marinid Madrasa",
+        "price": "Around 60 dirham",
+        "wikidata": "Q3332493",
+        "updated": "2023-06-10",
+        "lat": 34.039861,
+        "lng": -6.82725
+      }
+    ]
+  },
+  "2540850": {
+    "title": "Ouarzazate",
+    "revision": 5445979,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Kasbah Taourirt",
+        "price": "20 dirham",
+        "wikidata": "Q16593169",
+        "updated": "2019-05-03",
+        "lat": 30.9201242,
+        "lng": -6.8994339
+      },
+      {
+        "name": "Musée du Cinéma",
+        "price": "30 dirham",
+        "updated": "2019-05-03",
+        "lat": 30.9212519,
+        "lng": -6.8996159
+      }
+    ]
+  },
+  "2542715": {
+    "title": "Meknes",
+    "revision": 5453109,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Medersa Bou Inania",
+        "price": "60 dirham",
+        "wikidata": "Q29661",
+        "updated": "2018-02-27"
+      },
+      {
+        "name": "Mausoleum of Moulay Ismail",
+        "hours": "Daily 09:00–18:30, except for Fri when it turns into a mosque",
+        "price": "Free admission",
+        "wikidata": "Q3301845",
+        "updated": "2023-01-13"
+      },
+      {
+        "name": "Prison Kara",
+        "price": "60 dirham",
+        "wikidata": "Q12215503",
+        "updated": "2019-04-29"
+      },
+      {
+        "name": "Dar Jamai Museum",
+        "hours": "Wed-Mon 10:00–17:30",
+        "wikidata": "Q3360852",
+        "updated": "2026-09-19"
+      },
+      {
+        "name": "Meknes Museum",
+        "price": "10 dirham",
+        "updated": "2018-02-27",
+        "lat": 33.8939,
+        "lng": -5.5626
+      }
+    ]
+  },
+  "2542997": {
+    "title": "Marrakech",
+    "revision": 5456394,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Saadian Tombs",
+        "hours": "generally 09:00–17:00, although visitors should check current information before travelling",
+        "price": "Foreigners: adult 100 dirham, children aged 7–13 50 dirham; Moroccan nationals and residents: adult 30 dirham, child 10 dirham",
+        "wikidata": "Q2152745",
+        "updated": "2026-08-16",
+        "lat": 31.617187,
+        "lng": -7.988672
+      },
+      {
+        "name": "Majorelle Gardens",
+        "hours": "Oct-Apr: 08:00-17:30, May-Sep: 08:00-18:00, Ramadan: 09:00-17:00",
+        "price": "170 dirham, 30 dirham extra for the Berber Museum",
+        "wikidata": "Q1395431",
+        "updated": "2025-01-02",
+        "lat": 31.6415,
+        "lng": -8.0029
+      },
+      {
+        "name": "Yves Saint Laurent Museum",
+        "hours": "Thu-Tue 10:00 - 18:00",
+        "price": "120 dirham, combination ticket with Majorelle Gardens and Berber Museum 180 dirham, queues are far shorter here than at the gardens to buy tickets though you have to buy either a YSL Museum ticket or combination ticket",
+        "wikidata": "Q30727522",
+        "updated": "2025-01-01",
+        "lat": 31.6425,
+        "lng": -8.0032
+      },
+      {
+        "name": "Dar Si Saïd Museum",
+        "hours": "10:00–18:00",
+        "price": "Locals: adult 10 dirham, child below 12 3 dirham; tourists: adult 30 dirham",
+        "updated": "2019-11-17",
+        "lat": 31.6234055,
+        "lng": -7.9838624
+      },
+      {
+        "name": "Ben Youssef Madrasa",
+        "hours": "09:00–19:00 daily (during Ramadan 09:00–16:30), closed for religious holidays",
+        "price": "Foreigners 50 dirham; Moroccans (with ID) 20 dirham; children under 12 10 dirham",
+        "wikidata": "Q1560540",
+        "updated": "2026-10-11",
+        "lat": 31.63203,
+        "lng": -7.98618
+      },
+      {
+        "name": "El Bahia Palace",
+        "hours": "09:00–17:00",
+        "price": "Foreigners: adult 100 dirham, child aged 7–13 50 dirham; Moroccan/resident: adult 30 dirham, child aged 7–13 10 dirham",
+        "wikidata": "Q2465115",
+        "updated": "2026-08-17",
+        "lat": 31.62089,
+        "lng": -7.98414
+      },
+      {
+        "name": "El Badi Palace",
+        "hours": "09:00-17:00",
+        "price": "Foreigners: adult 100 dirham, child aged 7–13 50 dirham; Moroccan/resident: adult 30 dirham, child aged 7–13 10 dirham",
+        "wikidata": "Q1277747",
+        "updated": "2026-08-15",
+        "lat": 31.6187,
+        "lng": -7.9853
+      },
+      {
+        "name": "The Menara gardens",
+        "hours": "09:00-17:00",
+        "price": "Free admission",
+        "wikidata": "Q1920259",
+        "updated": "2018-01-17",
+        "lat": 31.61302,
+        "lng": -8.02146
+      },
+      {
+        "name": "Jewish Cemetery",
+        "hours": "09:00-17:00",
+        "price": "10 dirham",
+        "updated": "2019-11-17",
+        "lat": 31.62006,
+        "lng": -7.98018
+      },
+      {
+        "name": "Slat Al Azama Synagogue",
+        "hours": "09:00-19:00 (closed Sat)",
+        "price": "10 dirham",
+        "wikidata": "Q3508008",
+        "updated": "2019-11-17",
+        "lat": 31.620167,
+        "lng": -7.982385
+      },
+      {
+        "name": "Marrakech Museum",
+        "hours": "09:00-18:30",
+        "price": "50 dirham",
+        "wikidata": "Q3090631",
+        "updated": "2018-01-21",
+        "lat": 31.63158,
+        "lng": -7.98633
+      },
+      {
+        "name": "Maison de la Photographie",
+        "price": "80 dirham",
+        "updated": "2026-02-10",
+        "lat": 31.63206,
+        "lng": -7.98442
+      },
+      {
+        "name": "Agdal Gardens",
+        "price": "70 dirham for foreign adults",
+        "wikidata": "Q392057",
+        "updated": "2018-01-17",
+        "lat": 31.606111,
+        "lng": -7.979722
+      },
+      {
+        "name": "Almoravid Koubba",
+        "price": "50 dirham",
+        "updated": "2023-03-04",
+        "lat": 31.6315,
+        "lng": -7.9872
+      }
+    ]
+  },
+  "2548885": {
+    "title": "Fez",
+    "revision": 5440510,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Bou Inania Madrasa",
+        "hours": "09:00-18:00",
+        "price": "20 dirham",
+        "wikidata": "Q29660",
+        "updated": "2018-03-03",
+        "lat": 34.0622,
+        "lng": -4.98273
+      },
+      {
+        "name": "Al Attarine Madrasa",
+        "hours": "08:00-18:00",
+        "price": "50 dirham",
+        "wikidata": "Q4702240",
+        "updated": "2026-09-20",
+        "lat": 34.06513,
+        "lng": -4.97356
+      },
+      {
+        "name": "Borj Nord",
+        "hours": "Tue-Sun 09:00-12:00 and 14:00-18:00",
+        "price": "Entrance 50 dirham.",
+        "wikidata": "Q2911082",
+        "updated": "2026-09-20",
+        "lat": 34.06721,
+        "lng": -4.98482
+      },
+      {
+        "name": "Nejjarine Museum",
+        "hours": "10:00-17:00",
+        "price": "20 dirham",
+        "wikidata": "Q609167",
+        "updated": "2018-03-02",
+        "lat": 34.06482,
+        "lng": -4.97591
+      },
+      {
+        "name": "Dar Batha Museum",
+        "hours": "Wed-Mon 09:00-17:00",
+        "price": "60 dirham",
+        "wikidata": "Q3330322",
+        "updated": "2026-09-20",
+        "lat": 34.06033,
+        "lng": -4.98272
+      },
+      {
+        "name": "Garden Jnan Sbil",
+        "hours": "09:00-20:00",
+        "price": "Free admission",
+        "wikidata": "Q64896338",
+        "updated": "2018-03-03",
+        "lat": 34.05866,
+        "lng": -4.98789
+      },
+      {
+        "name": "Glaoui Palace",
+        "hours": "09:00-17:00",
+        "price": "No fixed price, approx. 25 dirham per person which occasionally includes guided tour",
+        "wikidata": "Q64896422",
+        "updated": "2018-03-03",
+        "lat": 34.059166,
+        "lng": -4.97928
+      },
+      {
+        "name": "Cherratine Madrasa",
+        "price": "20 dirham",
+        "wikidata": "Q25391717",
+        "updated": "2021-03-12"
+      }
+    ]
+  },
+  "2549263": {
+    "title": "Essaouira",
+    "revision": 5449718,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Essaouira Citadel",
+        "hours": "09:00-17:00",
+        "price": "60 dirham for foreigners",
+        "updated": "2019-06",
+        "lat": 31.51016,
+        "lng": -9.77382
+      }
+    ]
+  },
+  "2553455": {
+    "title": "Chefchaouen",
+    "revision": 5397407,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Kasbah",
+        "hours": "09:00–18:00",
+        "price": "80 dirham for foreigners, 10 dirham for locals",
+        "updated": "2024-06-26",
+        "lat": 35.16854,
+        "lng": -5.26166
+      },
+      {
+        "name": "Ecomuseum of Talassemtane National Park",
+        "price": "Free admission",
+        "updated": "2023-01-25",
+        "lat": 35.175011,
+        "lng": -5.264496
+      }
+    ]
+  },
+  "2553604": {
+    "title": "Casablanca",
+    "revision": 5429107,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "King Hassan II Mosque",
+        "hours": "Tours: Sat-Thu 08:00, 09:00, 10:00, 11:00, 14:00; Fri 08:00, 09:00, 10:00 and 14:00. In summer (Mar 15-Sep 15) also at 16:00",
+        "price": "130 dirham for Mosque, 30 dirham for museum, 140 for combined ticket",
+        "wikidata": "Q41346",
+        "updated": "2023-01-26",
+        "lat": 33.6084,
+        "lng": -7.63277
+      },
+      {
+        "name": "Mahkama du Pacha",
+        "hours": "Mon-Sat 08:00-12:00 & 14:00-18:00",
+        "wikidata": "Q42342896"
+      },
+      {
+        "name": "Villa des Arts",
+        "hours": "Tue-Sun 09:30-19:00 (except public holidays)",
+        "price": "free of charge",
+        "lat": 33.5862,
+        "lng": -7.6293
+      },
+      {
+        "name": "Loft Art Gallery",
+        "hours": "Mon-Fri 09:30-12:30 and 14:30-19:30; Sat 09:30-12:30",
+        "lat": 33.59236,
+        "lng": -7.6439
+      },
+      {
+        "name": "Solidarité Féminine Association's Hammam",
+        "hours": "Tue-Sun 08:00-21:00, Mon 08:00-18:00",
+        "price": "Entrance 40 dirham",
+        "updated": "2016-06-14",
+        "lat": 33.578539,
+        "lng": -7.628301
+      }
+    ]
+  },
+  "2561668": {
+    "title": "Agadir",
+    "revision": 5442368,
+    "source": "Wikivoyage snapshot",
+    "entries": [
+      {
+        "name": "Fortress",
+        "price": "Free admission",
+        "updated": "2017-10-11",
+        "lat": 30.429313,
+        "lng": -9.625221
+      },
+      {
+        "name": "Zoo",
+        "price": "Free",
+        "lat": 30.4199,
+        "lng": -9.6017
+      },
+      {
+        "name": "Souk El Had",
+        "hours": "Tue-Sun",
+        "lat": 30.4123306,
+        "lng": -9.5823627
+      }
+    ]
+  }
+}

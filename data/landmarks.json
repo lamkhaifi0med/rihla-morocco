@@ -1,0 +1,1003 @@
+{
+  "Q41346": {
+    "id": "Q41346",
+    "name": "Hassan II Mosque",
+    "description": "Mosque in Casablanca, Morocco",
+    "lat": 33.60734166666667,
+    "lng": -7.632561111111111
+  },
+  "Q258348": {
+    "id": "Q258348",
+    "name": "Jemaa el-Fnaa",
+    "description": "urban square and market in Marrakech and Moroccan cultural heritage site",
+    "lat": 31.625971,
+    "lng": -7.989098
+  },
+  "Q2465115": {
+    "id": "Q2465115",
+    "name": "Bahia Palace",
+    "description": "palace and museum in Marrakesh, Morocco",
+    "lat": 31.62159167,
+    "lng": -7.98223056
+  },
+  "Q468574": {
+    "id": "Q468574",
+    "name": "American Legation, Tangier",
+    "description": "government building",
+    "lat": 35.783862777778,
+    "lng": -5.8108841666667
+  },
+  "Q5595107": {
+    "id": "Q5595107",
+    "name": "Grand Socco",
+    "description": "Moroccan cultural heritage site",
+    "lat": 35.7840683,
+    "lng": -5.8133178
+  },
+  "Q2405581": {
+    "id": "Q2405581",
+    "name": "Habous",
+    "description": "neighborhood of Casablanca, Morocco",
+    "lat": 33.5774,
+    "lng": -7.6064
+  },
+  "Q11858823": {
+    "id": "Q11858823",
+    "name": "Medina of Essaouira",
+    "description": "World Heritage site in Morocco",
+    "lat": 31.51441,
+    "lng": -9.768904
+  },
+  "Q55264662": {
+    "id": "Q55264662",
+    "name": "Essaouira Ramparts",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.514194444444,
+    "lng": -9.7716888888889
+  },
+  "Q15921409": {
+    "id": "Q15921409",
+    "name": "Port of Essaouira",
+    "description": "Port in Morocco",
+    "lat": 31.509,
+    "lng": -9.77427
+  },
+  "Q579331": {
+    "id": "Q579331",
+    "name": "Hassan Tower",
+    "description": "Mosque in Rabat, Morocco",
+    "lat": 34.0241,
+    "lng": -6.82272
+  },
+  "Q1070799": {
+    "id": "Q1070799",
+    "name": "Ain Diab",
+    "description": "neighborhood in Casablanca, Morocco",
+    "lat": 33.58138,
+    "lng": -7.68451
+  },
+  "Q2569036": {
+    "id": "Q2569036",
+    "name": "Kasbah of the Udayas",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.03055555555556,
+    "lng": -6.835555555555556
+  },
+  "Q1137533": {
+    "id": "Q1137533",
+    "name": "Koutoubia Mosque",
+    "description": "mosque in Marrakesh, Morocco",
+    "lat": 31.624124,
+    "lng": -7.993541
+  },
+  "Q12192689": {
+    "id": "Q12192689",
+    "name": "Medina of Casablanca",
+    "description": "historical quarter in Casablanca, Morocco",
+    "lat": 33.6004,
+    "lng": -7.6248
+  },
+  "Q4944735": {
+    "id": "Q4944735",
+    "name": "Borj Al Baroud",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.48901,
+    "lng": -9.775625
+  },
+  "Q5067821": {
+    "id": "Q5067821",
+    "name": "Chaim Pinto Synagogue",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.515953,
+    "lng": -9.767328
+  },
+  "Q5093840": {
+    "id": "Q5093840",
+    "name": "Simon Attias Synagogue",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.515718,
+    "lng": -9.768001
+  },
+  "Q102401443": {
+    "id": "Q102401443",
+    "name": "Bayt Dakira",
+    "description": "Moroccan Jewish museum in Essaouira, Morocco",
+    "lat": 31.51345180647219,
+    "lng": -9.771117673389046
+  },
+  "Q103021546": {
+    "id": "Q103021546",
+    "name": "Slat Lkahal Synagogue",
+    "description": "synagogue in Morocco",
+    "lat": 31.515721,
+    "lng": -9.768006
+  },
+  "Q21619234": {
+    "id": "Q21619234",
+    "name": "Sqala of the port",
+    "description": "building in Morocco",
+    "lat": 31.50997,
+    "lng": -9.774382
+  },
+  "Q4898811": {
+    "id": "Q4898811",
+    "name": "Church of Saint Andrew",
+    "description": "building in Morocco",
+    "lat": 35.78472222,
+    "lng": -5.82305556
+  },
+  "Q5221954": {
+    "id": "Q5221954",
+    "name": "Dar el Makhzen (Tangier)",
+    "description": "Moroccan cultural heritage site",
+    "lat": 35.78861111,
+    "lng": -5.81277778
+  },
+  "Q5464987": {
+    "id": "Q5464987",
+    "name": "Fondation Lorin",
+    "description": "art museum in Rue Es-Siaghine in Tangier, Morocco",
+    "lat": 35.7845,
+    "lng": -5.81186
+  },
+  "Q17013683": {
+    "id": "Q17013683",
+    "name": "Petit Socco",
+    "description": "Moroccan cultural heritage site",
+    "lat": 35.78543,
+    "lng": -5.81064
+  },
+  "Q7682971": {
+    "id": "Q7682971",
+    "name": "The Great Mosque of Tangier",
+    "description": "mosque in Tangier, Morocco",
+    "lat": 35.7662,
+    "lng": -5.82365
+  },
+  "Q25206259": {
+    "id": "Q25206259",
+    "name": "Church of the Immaculate Conception",
+    "description": "church in Tangier",
+    "lat": 35.78528,
+    "lng": -5.81137
+  },
+  "Q80897158": {
+    "id": "Q80897158",
+    "name": "Kasbah Mosque in Tangier",
+    "description": "Mosque in Tangier, Morocco",
+    "lat": 35.78816666666667,
+    "lng": -5.812597222222222
+  },
+  "Q116291098": {
+    "id": "Q116291098",
+    "name": "Abdelhafid Palace",
+    "description": "historic structure in Tangier, Morocco",
+    "lat": 35.78557,
+    "lng": -5.82153
+  },
+  "Q116763716": {
+    "id": "Q116763716",
+    "name": "Mohammed V Mosque",
+    "description": "Mosque in Tangier, Morocco",
+    "lat": 35.781,
+    "lng": -5.8197
+  },
+  "Q116788613": {
+    "id": "Q116788613",
+    "name": "French Church of Tangier",
+    "description": "church in Tangier, Morocco",
+    "lat": 35.7747,
+    "lng": -5.8071
+  },
+  "Q116814371": {
+    "id": "Q116814371",
+    "name": "Lalla Abla Mosque",
+    "description": "mosque in Tangier, Morocco",
+    "lat": 35.78946,
+    "lng": -5.807
+  },
+  "Q2020229": {
+    "id": "Q2020229",
+    "name": "Port of Casablanca",
+    "description": "port in Morocco",
+    "lat": 33.601395,
+    "lng": -7.61447
+  },
+  "Q2415827": {
+    "id": "Q2415827",
+    "name": "Casablanca Cathedral",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.59111111,
+    "lng": -7.62444444
+  },
+  "Q7698452": {
+    "id": "Q7698452",
+    "name": "Temple Beth-El",
+    "description": "synagogue in Casablanca, Morocco",
+    "lat": 33.5968,
+    "lng": -7.62965
+  },
+  "Q3096139": {
+    "id": "Q3096139",
+    "name": "Casa-Port railway station",
+    "description": "railway station in Morocco",
+    "lat": 33.599181,
+    "lng": -7.611875
+  },
+  "Q593909": {
+    "id": "Q593909",
+    "name": "Museum of Moroccan Judaism",
+    "description": "Museum for Jewish cultures in Casablanca, Morocco",
+    "lat": 33.5556748,
+    "lng": -7.6423557
+  },
+  "Q28221791": {
+    "id": "Q28221791",
+    "name": "Ettedgui Synagogue",
+    "description": "synagogue in Casablanca, Morocco",
+    "lat": 33.602015,
+    "lng": -7.619601
+  },
+  "Q60576667": {
+    "id": "Q60576667",
+    "name": "Casablanca Clock Tower",
+    "description": "clock tower near UN Square in Casablanca, Morocco",
+    "lat": 33.5969,
+    "lng": -7.61724
+  },
+  "Q56277500": {
+    "id": "Q56277500",
+    "name": "United Nations Square",
+    "description": "square in Casablanca, Morocco",
+    "lat": 33.594861111111,
+    "lng": -7.6185555555556
+  },
+  "Q52166753": {
+    "id": "Q52166753",
+    "name": "Arab League Park of Casablanca",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.587735,
+    "lng": -7.62463
+  },
+  "Q42342878": {
+    "id": "Q42342878",
+    "name": "Central Market",
+    "description": "historic market in Casablanca, Morocco",
+    "lat": 33.594706,
+    "lng": -7.612006
+  },
+  "Q59191645": {
+    "id": "Q59191645",
+    "name": "Muhammad V Square",
+    "description": "public square in Casablanca",
+    "lat": 33.59111,
+    "lng": -7.618589
+  },
+  "Q60572928": {
+    "id": "Q60572928",
+    "name": "Al-Quds Mosque",
+    "description": "Mosque in Casablanca, Morocco",
+    "lat": 33.59938889,
+    "lng": -7.58338889
+  },
+  "Q2942285": {
+    "id": "Q2942285",
+    "name": "Notre-Dame-de-Lourdes Church",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.582676,
+    "lng": -7.615759
+  },
+  "Q94462710": {
+    "id": "Q94462710",
+    "name": "Sunnah Mosque",
+    "description": "Mosque in Casablanca, Morocco",
+    "lat": 33.561738582741064,
+    "lng": -7.6093530216282215
+  },
+  "Q106201378": {
+    "id": "Q106201378",
+    "name": "Church of San Buenaventura",
+    "description": "former Catholic church in Casablanca, Morocco",
+    "lat": 33.60155085142232,
+    "lng": -7.620124299762108
+  },
+  "Q105979124": {
+    "id": "Q105979124",
+    "name": "Mausoleum of Allal al-Qairawani",
+    "description": "building",
+    "lat": 33.60344231392995,
+    "lng": -7.619626248032276
+  },
+  "Q28374611": {
+    "id": "Q28374611",
+    "name": "El Hank Lighthouse",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.60992,
+    "lng": -7.65467
+  },
+  "Q117012077": {
+    "id": "Q117012077",
+    "name": "Ould Al Hamra Mosque",
+    "description": "mosque in Casablanca, Morocco",
+    "lat": 33.6015,
+    "lng": -7.61834
+  },
+  "Q117188267": {
+    "id": "Q117188267",
+    "name": "Mohammadi Mosque",
+    "description": "mosque in Casablanca, Morocco",
+    "lat": 33.57630555555556,
+    "lng": -7.606055555555556
+  },
+  "Q1395431": {
+    "id": "Q1395431",
+    "name": "Majorelle Garden",
+    "description": "art museum garden in Marrakesh, Morocco",
+    "lat": 31.6415,
+    "lng": -8.0029
+  },
+  "Q1560540": {
+    "id": "Q1560540",
+    "name": "Ben Youssef Madrasa",
+    "description": "historic monument in Marrakesh, Morocco",
+    "lat": 31.632,
+    "lng": -7.986
+  },
+  "Q3090631": {
+    "id": "Q3090631",
+    "name": "Marrakech Museum",
+    "description": "art museum in Marrakesh, Morocco",
+    "lat": 31.631214,
+    "lng": -7.986771
+  },
+  "Q1277747": {
+    "id": "Q1277747",
+    "name": "El Badi Palace",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.618333,
+    "lng": -7.985833
+  },
+  "Q4837238": {
+    "id": "Q4837238",
+    "name": "Bab er-Robb",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.6172,
+    "lng": -7.9906
+  },
+  "Q1920259": {
+    "id": "Q1920259",
+    "name": "Menara gardens",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.616703,
+    "lng": -8.024237
+  },
+  "Q3076107": {
+    "id": "Q3076107",
+    "name": "Shrob ou shouf fountain",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.633554,
+    "lng": -7.987687
+  },
+  "Q4837210": {
+    "id": "Q4837210",
+    "name": "Bab Agnaou",
+    "description": "city gate of Marrakesh, Morocco",
+    "lat": 31.617611111111,
+    "lng": -7.9906666666667
+  },
+  "Q4886745": {
+    "id": "Q4886745",
+    "name": "Ibn Yusuf Mosque",
+    "description": "Mosque in Marrakesh, Morocco",
+    "lat": 31.631925,
+    "lng": -7.98716111
+  },
+  "Q1948938": {
+    "id": "Q1948938",
+    "name": "Al-Mansour Mosque",
+    "description": "mosque in Marrakesh, Morocco",
+    "lat": 31.61761111,
+    "lng": -7.98888889
+  },
+  "Q15958582": {
+    "id": "Q15958582",
+    "name": "Ibn Salah Mosque",
+    "description": "mosque in Marrakesh, Morocco",
+    "lat": 31.6296,
+    "lng": -7.98259
+  },
+  "Q30727522": {
+    "id": "Q30727522",
+    "name": "Yves Saint Laurent Museum in Marrakesh",
+    "description": "museum dedicated to the fashion designer Yves Saint Laurent",
+    "lat": 31.642788,
+    "lng": -8.003141
+  },
+  "Q59956159": {
+    "id": "Q59956159",
+    "name": "Dar el Bacha",
+    "description": "historic house museum in Marrakech, Morocco",
+    "lat": 31.631586,
+    "lng": -7.992193
+  },
+  "Q65034641": {
+    "id": "Q65034641",
+    "name": "Bab Doukkala Grand Mosque",
+    "description": "Mosque in Marrakesh, Morocco",
+    "lat": 31.631698,
+    "lng": -7.995917
+  },
+  "Q3324857": {
+    "id": "Q3324857",
+    "name": "Al-Shorafaa Mosque",
+    "description": "Mosque in Marrakesh, Morocco",
+    "lat": 31.6296,
+    "lng": -7.98949
+  },
+  "Q92061407": {
+    "id": "Q92061407",
+    "name": "Buraima Mosque",
+    "description": "Mosque in Marrakesh, Morocco",
+    "lat": 31.616416666666666,
+    "lng": -7.982694444444444
+  },
+  "Q58977891": {
+    "id": "Q58977891",
+    "name": "Walls of Marrakech",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.631804,
+    "lng": -7.989305
+  },
+  "Q12195501": {
+    "id": "Q12195501",
+    "name": "Bab Aghmat",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.623865,
+    "lng": -7.974558
+  },
+  "Q58897216": {
+    "id": "Q58897216",
+    "name": "Bab El Khemis (Marrakech)",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.641409,
+    "lng": -7.985413
+  },
+  "Q3329122": {
+    "id": "Q3329122",
+    "name": "Dar Si Said Museum",
+    "description": "museum in Morocco",
+    "lat": 31.623333333333,
+    "lng": -7.9836111111111
+  },
+  "Q96394004": {
+    "id": "Q96394004",
+    "name": "Mouassine Museum",
+    "description": "museum and historic house in Marrakesh, Morocco",
+    "lat": 31.629305555555554,
+    "lng": -7.988833333333333
+  },
+  "Q12195551": {
+    "id": "Q12195551",
+    "name": "Bab Dukkala",
+    "description": "gate located northwest of the Medina of Marrakesh",
+    "lat": 31.634097,
+    "lng": -7.998935
+  },
+  "Q58897207": {
+    "id": "Q58897207",
+    "name": "Bab Debbagh",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.634143,
+    "lng": -7.979041
+  },
+  "Q3508008": {
+    "id": "Q3508008",
+    "name": "Slat Al Azama Synagogue",
+    "description": "Synagogue in Marrakesh, Morocco",
+    "lat": 31.6201669,
+    "lng": -7.9823847
+  },
+  "Q58974467": {
+    "id": "Q58974467",
+    "name": "Mouassine Fountain",
+    "description": "Moroccan cultural heritage site",
+    "lat": 31.629996,
+    "lng": -7.989281
+  },
+  "Q219028": {
+    "id": "Q219028",
+    "name": "Mausoleum of Mohammed V",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.02261389,
+    "lng": -6.82194722
+  },
+  "Q12238602": {
+    "id": "Q12238602",
+    "name": "Museum of History and Civilizations in Rabat",
+    "description": "archaeological museum in Rabat, Morocco",
+    "lat": 34.01361111,
+    "lng": -6.83138889
+  },
+  "Q2942435": {
+    "id": "Q2942435",
+    "name": "St. Peter's Cathedral (Rabat)",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.0179,
+    "lng": -6.83125
+  },
+  "Q4504655": {
+    "id": "Q4504655",
+    "name": "Russian Orthodox Church in Rabat",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.011861111111,
+    "lng": -6.8520138888889
+  },
+  "Q2415786": {
+    "id": "Q2415786",
+    "name": "The Great Mosque of Salé",
+    "description": "mosque in Salé, Morocco",
+    "lat": 34.04,
+    "lng": -6.8275
+  },
+  "Q20726223": {
+    "id": "Q20726223",
+    "name": "Mohammed VI Museum of Modern and Contemporary Art",
+    "description": "contemporary and modern art museum in Rabat, Morocco",
+    "lat": 34.01527778,
+    "lng": -6.83277778
+  },
+  "Q48815822": {
+    "id": "Q48815822",
+    "name": "Ahl Fez Mosque",
+    "description": "Mosque in Rabat, Morocco",
+    "lat": 34.007662,
+    "lng": -6.83486
+  },
+  "Q2389277": {
+    "id": "Q2389277",
+    "name": "Bab el-Mrissa",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.032708,
+    "lng": -6.820187
+  },
+  "Q58897235": {
+    "id": "Q58897235",
+    "name": "Bab Lakbir",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.030938,
+    "lng": -6.836626
+  },
+  "Q3332493": {
+    "id": "Q3332493",
+    "name": "Marinid Madrasa of Salé",
+    "description": "madrasa in Morocco",
+    "lat": 34.03986111111111,
+    "lng": -6.82725
+  },
+  "Q90432220": {
+    "id": "Q90432220",
+    "name": "Sunnah Mosque",
+    "description": "Mosque in Rabat, Morocco",
+    "lat": 34.01336,
+    "lng": -6.833051
+  },
+  "Q92070974": {
+    "id": "Q92070974",
+    "name": "The Great Mosque of Rabat",
+    "description": "Mosque in Rabat, Morocco",
+    "lat": 34.025762,
+    "lng": -6.833598
+  },
+  "Q92071098": {
+    "id": "Q92071098",
+    "name": "Moulay Slimane Mosque",
+    "description": "Mosque in Rabat, Morocco",
+    "lat": 34.023484,
+    "lng": -6.837322
+  },
+  "Q9163659": {
+    "id": "Q9163659",
+    "name": "Bab ar-Rwah",
+    "description": "gate in Rabat, Morocco",
+    "lat": 34.012833333333,
+    "lng": -6.8376388888889
+  },
+  "Q64809079": {
+    "id": "Q64809079",
+    "name": "Royal Theatre of Rabat",
+    "description": "performing arts centre in Rabat, Morocco",
+    "lat": 34.025586111111,
+    "lng": -6.8157669444444
+  },
+  "Q103025679": {
+    "id": "Q103025679",
+    "name": "Rabbi Shalom Zaoui synagogue",
+    "description": "moroccon synagogue",
+    "lat": 34.025975,
+    "lng": -6.827675
+  },
+  "Q25452628": {
+    "id": "Q25452628",
+    "name": "Mohammed VI Tower",
+    "description": "skyscraper in Sale, Morocco",
+    "lat": 34.019018,
+    "lng": -6.80513
+  },
+  "Q3330137": {
+    "id": "Q3330137",
+    "name": "Oudaya museum",
+    "description": "public museum in Rabat, Morocco",
+    "lat": 34.03051750632782,
+    "lng": -6.835693163365396
+  },
+  "Q105734918": {
+    "id": "Q105734918",
+    "name": "Lalla Al-Shahba Mosque",
+    "description": "mosque in Salé, Morocco",
+    "lat": 34.037011,
+    "lng": -6.821815083333333
+  },
+  "Q4120596": {
+    "id": "Q4120596",
+    "name": "Ibn Danan Synagogue",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.052683,
+    "lng": -4.991686
+  },
+  "Q29660": {
+    "id": "Q29660",
+    "name": "Bou Inania Madrasa",
+    "description": "cultural heritage site in Fez, Morocco",
+    "lat": 34.062208,
+    "lng": -4.982733
+  },
+  "Q4702240": {
+    "id": "Q4702240",
+    "name": "Al-Attarine Madrasa",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.065138888889,
+    "lng": -4.9736111111111
+  },
+  "Q2881543": {
+    "id": "Q2881543",
+    "name": "Bab Bou Jeloud",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.061692,
+    "lng": -4.984029
+  },
+  "Q11929683": {
+    "id": "Q11929683",
+    "name": "Kasbah of Cherarda",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.0625,
+    "lng": -4.991389
+  },
+  "Q20406528": {
+    "id": "Q20406528",
+    "name": "Bab al-Amer",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.051433,
+    "lng": -4.994139
+  },
+  "Q48815178": {
+    "id": "Q48815178",
+    "name": "Kasbah An-Nouar",
+    "description": "walled district and former military enclosure in Fez, Morocco",
+    "lat": 34.062536,
+    "lng": -4.986013
+  },
+  "Q12192652": {
+    "id": "Q12192652",
+    "name": "Medersa Al Mesbahia",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.065194444444444,
+    "lng": -4.973194444444444
+  },
+  "Q609167": {
+    "id": "Q609167",
+    "name": "Funduq al-Najjariyyin",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.064861111111114,
+    "lng": -4.9758611111111115
+  },
+  "Q3330322": {
+    "id": "Q3330322",
+    "name": "Dar Batha",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.060583333333334,
+    "lng": -4.982722222222222
+  },
+  "Q12241648": {
+    "id": "Q12241648",
+    "name": "Seffarin Madrasa",
+    "description": "madrasa in Fez, Morocco",
+    "lat": 34.064152777778,
+    "lng": -4.9725722222222
+  },
+  "Q48815673": {
+    "id": "Q48815673",
+    "name": "Sahrij Madrasa",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.063011,
+    "lng": -4.968676
+  },
+  "Q48816370": {
+    "id": "Q48816370",
+    "name": "Al Raseef Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.06254166666667,
+    "lng": -4.973305555555555
+  },
+  "Q48816742": {
+    "id": "Q48816742",
+    "name": "Al-Sharabliyyin Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.064861111111114,
+    "lng": -4.977805555555555
+  },
+  "Q25391717": {
+    "id": "Q25391717",
+    "name": "Cherratine Madrasa",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.06402777777778,
+    "lng": -4.973888888888888
+  },
+  "Q85739519": {
+    "id": "Q85739519",
+    "name": "Abu Al-Hassan Al-Marini Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.062,
+    "lng": -4.982277777777778
+  },
+  "Q85757201": {
+    "id": "Q85757201",
+    "name": "Al-Diwan Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.065583333333336,
+    "lng": -4.973944444444444
+  },
+  "Q83516087": {
+    "id": "Q83516087",
+    "name": "Place Bou Jeloud",
+    "description": "public square in Fes, Morocco",
+    "lat": 34.06111111111111,
+    "lng": -4.986111111111111
+  },
+  "Q12195536": {
+    "id": "Q12195536",
+    "name": "Bab Mahrouk",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.062606,
+    "lng": -4.985626
+  },
+  "Q12195531": {
+    "id": "Q12195531",
+    "name": "Bab Ftouh",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.06,
+    "lng": -4.96444444
+  },
+  "Q83143101": {
+    "id": "Q83143101",
+    "name": "Borj Neffara",
+    "description": "tower in Morocco",
+    "lat": 34.06480556,
+    "lng": -4.97388889
+  },
+  "Q85748417": {
+    "id": "Q85748417",
+    "name": "Bou Jeloud Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.061055555555555,
+    "lng": -4.984583333333333
+  },
+  "Q85764284": {
+    "id": "Q85764284",
+    "name": "The Great Mosque of New Fez",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.05748333333333,
+    "lng": -4.9916277777777776
+  },
+  "Q85786488": {
+    "id": "Q85786488",
+    "name": "Moulay Abdullah Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.056916666666666,
+    "lng": -4.994055555555556
+  },
+  "Q85740372": {
+    "id": "Q85740372",
+    "name": "Alhamra Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.05530556,
+    "lng": -4.98997222
+  },
+  "Q58897414": {
+    "id": "Q58897414",
+    "name": "Southern Tower (Fes)",
+    "description": "Moroccan cultural heritage site",
+    "lat": 34.054032,
+    "lng": -4.969998
+  },
+  "Q96371644": {
+    "id": "Q96371644",
+    "name": "Al-Bayda Mosque",
+    "description": "Mosque in Fez, Morocco",
+    "lat": 34.05597222222222,
+    "lng": -4.99025
+  },
+  "Q105229424": {
+    "id": "Q105229424",
+    "name": "The Great Mosque of Asilah",
+    "description": "mosque in Asilah, Morocco",
+    "lat": 35.46549578458524,
+    "lng": -6.036499099986368
+  },
+  "Q57703822": {
+    "id": "Q57703822",
+    "name": "Olhão Garden",
+    "description": "Moroccan cultural heritage site",
+    "lat": 30.424241,
+    "lng": -9.597029
+  },
+  "Q2065708": {
+    "id": "Q2065708",
+    "name": "Kasbah of Agadir",
+    "description": "Moroccan cultural heritage site",
+    "lat": 30.42944,
+    "lng": -9.62417
+  },
+  "Q29661": {
+    "id": "Q29661",
+    "name": "Bou Inania Madrasa",
+    "description": "cultural heritage site in Meknes, Morocco",
+    "lat": 33.895194444444,
+    "lng": -5.5652777777778
+  },
+  "Q797526": {
+    "id": "Q797526",
+    "name": "Bab El-Baradeiyin Mosque",
+    "description": "Mosque in Meknes, Morocco",
+    "lat": 33.89972,
+    "lng": -5.5675
+  },
+  "Q17605947": {
+    "id": "Q17605947",
+    "name": "Meknes Grand Mosque",
+    "description": "mosque in Meknes, Morocco",
+    "lat": 33.895278,
+    "lng": -5.565833
+  },
+  "Q91923911": {
+    "id": "Q91923911",
+    "name": "Lalla Aouda Mosque",
+    "description": "Mosque in Meknes, Morocco",
+    "lat": 33.893055555555556,
+    "lng": -5.561416666666666
+  },
+  "Q3360852": {
+    "id": "Q3360852",
+    "name": "Dar Jamaï palace",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.893767,
+    "lng": -5.566557
+  },
+  "Q2877688": {
+    "id": "Q2877688",
+    "name": "Bab Mansour",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.892611111111,
+    "lng": -5.5646388888889
+  },
+  "Q3301845": {
+    "id": "Q3301845",
+    "name": "Mausoleum of Moulay Ismail",
+    "description": "building in Africa",
+    "lat": 33.890821,
+    "lng": -5.563315
+  },
+  "Q12195515": {
+    "id": "Q12195515",
+    "name": "Bab El Khemis",
+    "description": "city gate in the medina of Meknès in Morocco",
+    "lat": 33.89140197076992,
+    "lng": -5.572407245700166
+  },
+  "Q101001054": {
+    "id": "Q101001054",
+    "name": "Mausoleum of Cheikh Al Kamel",
+    "description": "historic religious complex in Mekness, Morocco",
+    "lat": 33.89885,
+    "lng": -5.57046
+  },
+  "Q103029242": {
+    "id": "Q103029242",
+    "name": "Rabbi Meir Toledano Synagogue in Meknes",
+    "description": "Synagogue in Meknes, Morocco",
+    "lat": 33.888825,
+    "lng": -5.57124
+  },
+  "Q938643": {
+    "id": "Q938643",
+    "name": "Bab Berdieyinne",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.901082,
+    "lng": -5.568317
+  },
+  "Q18420143": {
+    "id": "Q18420143",
+    "name": "Heri es-Swani",
+    "description": "Moroccan cultural heritage site",
+    "lat": 33.880535,
+    "lng": -5.557493
+  },
+  "Q12192955": {
+    "id": "Q12192955",
+    "name": "The Great Mosque of Chefchaouen",
+    "description": "mosque in Chefchaouen, Morocco",
+    "lat": 35.16843055555555,
+    "lng": -5.262333333333333
+  },
+  "Q71105136": {
+    "id": "Q71105136",
+    "name": "Isaac Ben Walid Synagogue",
+    "description": "synagogue in Tetuan, Morocco",
+    "lat": 35.570032,
+    "lng": -5.367157
+  },
+  "Q111181279": {
+    "id": "Q111181279",
+    "name": "Royal Palace of Tétouan",
+    "description": "is a palace of the Moroccan Monarchy in Tétouan, Morocco, and the former main seat of political authority of the Spanish protectorate in Morocco from 1913 to 1956",
+    "lat": 35.57058333333334,
+    "lng": -5.368527777777778
+  },
+  "Q16335733": {
+    "id": "Q16335733",
+    "name": "Archaeological Museum of Tétouan",
+    "description": "Tétouan, Morocco",
+    "lat": 35.57055556,
+    "lng": -5.37027778
+  },
+  "Q64956001": {
+    "id": "Q64956001",
+    "name": "Musée d'ethnographie à Tétouan",
+    "description": "ethnographic Museum in Tétouan, Morocco",
+    "lat": 35.57029728191463,
+    "lng": -5.363957233256539
+  },
+  "Q16593169": {
+    "id": "Q16593169",
+    "name": "Ksar of Taourirt",
+    "description": "Moroccan cultural heritage site",
+    "lat": 30.92011,
+    "lng": -6.89943
+  },
+  "Q20971022": {
+    "id": "Q20971022",
+    "name": "Dar Soltane",
+    "description": "fortress in Safi",
+    "lat": 32.298969,
+    "lng": -9.236876
+  }
+}
