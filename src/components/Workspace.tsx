@@ -595,6 +595,9 @@ export default function Workspace({
                   {trip.items.length ? (
                     <>
                       <DayBook
+                        research={(id) =>
+                          act({ action: "research", itemId: id })
+                        }
                         view={v}
                         trip={trip}
                         date={date}
@@ -703,6 +706,9 @@ export default function Workspace({
                               </div>
                             )}
                             <DayBook
+                              research={(id) =>
+                                act({ action: "research", itemId: id })
+                              }
                               view={v}
                               trip={trip}
                               date={date}

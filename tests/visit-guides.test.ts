@@ -1,3 +1,4 @@
+import { citedNote } from "../src/server/research";
 import { expect, it } from "vitest";
 import { placesByIds } from "../src/server/geography";
 import { visitGuides } from "../src/server/visit-guides";
@@ -53,4 +54,27 @@ it("keeps source revisions when offline and does not infer unmatched prices", as
   expect(guides[m.id].source).toBe("Wikivoyage snapshot");
   expect(visitorInfo(guides[m.id], "Q2465115")?.price).toBeTruthy();
   expect(visitorInfo(guides[e.id], "Q11858823")).toBeUndefined();
+});
+
+it("rejects uncited research and renders only hosted search citations", () => {
+  const tool = { type: "web_search_call", status: "completed" };
+  const note = {
+    type: "message",
+    content: [
+      {
+        type: "output_text",
+        text: "Open on Monday.",
+        annotations: [
+          { type: "url_citation", url: "javascript:alert(1)" },
+          {
+            type: "url_citation",
+            url: "https://example.com/visit?utm_source=openai",
+          },
+        ],
+      },
+    ],
+  };
+  expect(() => citedNote([note])).toThrow();
+  expect(() => citedNote([tool])).toThrow();
+  expect(citedNote([tool, note]).urls).toEqual(["https://example.com/visit"]);
 });

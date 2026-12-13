@@ -1,0 +1,89 @@
+{
+  "Q5595107": {
+    "publisher": "MoroccoMuseum",
+    "url": "https://www.moroccomuseum.com/en/sites/grand-socco-tanger",
+    "note": "Public square. Sightseeing in the square is free. Shops keep their own hours.",
+    "checked": "2026-12-13",
+    "price": "Free"
+  },
+  "Q7682971": {
+    "publisher": "Tangier walking guide",
+    "url": "https://free-walking.tours/tangier/",
+    "note": "Plan to see the mosque from the street. Interior access is restricted to Muslim visitors.",
+    "checked": "2026-12-13"
+  },
+  "Q80897158": {
+    "publisher": "Tangier walking guide",
+    "url": "https://free-walking.tours/tangier/",
+    "note": "Admire the exterior from the kasbah streets. Interior access is restricted to Muslim visitors.",
+    "checked": "2026-12-13"
+  },
+  "Q4898811": {
+    "publisher": "Friends of St Andrew",
+    "url": "https://www.fosat.org.uk/about-the-church-of-st-andrew-tangier",
+    "note": "The church and gardens welcome visitors except on Fridays. Confirm the time with the caretaker.",
+    "checked": "2026-12-13",
+    "hours": "Closed Fri"
+  },
+  "Q5221954": {
+    "publisher": "Fondation Nationale des Musées",
+    "url": "https://www.fnm.ma/museums/28",
+    "note": "Kasbah Museum in the former palace. Ages 12–18 pay 15 MAD and children under 12 pay 5 MAD. The adult rate applies above 18.",
+    "checked": "2026-12-13",
+    "price": "30 MAD",
+    "hours": "Wed-Mon 10:00–18:00"
+  },
+  "Q116291098": {
+    "publisher": "Italian Cultural Institute",
+    "url": "https://iicrabat.esteri.it/fr/gli_eventi/calendario/porte-aperte-le-palais-des-institutions-italiennes-de-tanger-ouvre-ses-portes-au-public/",
+    "note": "The institute has hosted special open days here. Check its event calendar before planning an interior visit.",
+    "checked": "2026-12-13"
+  },
+  "Q42342878": {
+    "publisher": "Visit Casablanca",
+    "url": "https://visitcasablanca.ma/pois/marche-central/",
+    "note": "These are the market’s listed hours. Individual stalls may vary.",
+    "checked": "2026-12-13",
+    "hours": "08:30–16:30"
+  },
+  "Q12192689": {
+    "publisher": "MoroccoMuseum",
+    "url": "https://www.moroccomuseum.com/en/sites/ancienne-medina-casablanca",
+    "note": "No entry ticket for the old quarter. Shops and individual venues have their own schedules.",
+    "checked": "2026-12-13",
+    "price": "Free"
+  },
+  "Q2415827": {
+    "publisher": "Visit Casablanca",
+    "url": "https://visitcasablanca.ma/en/pois/eglise-sacre-coeur/",
+    "note": "The former cathedral hosts cultural events. Check for an event before planning to go inside.",
+    "checked": "2026-12-13"
+  },
+  "Q60576667": {
+    "publisher": "Made in City",
+    "url": "https://www.madein.city/casablanca/en/places/ancienne-medina-et-tour-de-lhorloge-heybwsoihap1y7s2o4lv5s88/",
+    "note": "View the tower from United Nations Square at the entrance to the medina. There is no interior tour.",
+    "checked": "2026-12-13"
+  },
+  "Q258348": {
+    "publisher": "MoroccoMuseum",
+    "url": "https://www.moroccomuseum.com/en/sites/jemaa-el-fna",
+    "note": "Entry to the square is free. Food and other purchases are separate.",
+    "checked": "2026-12-13",
+    "price": "Free"
+  },
+  "Q11858823": {
+    "publisher": "Essaouira.org",
+    "url": "https://essaouira.org/en/visit/landmarks/essaouira-medina-unesco",
+    "note": "The medina streets have no opening schedule or entry ticket. Some monuments inside charge separately.",
+    "checked": "2026-12-13",
+    "price": "Free"
+  },
+  "Q55264662": {
+    "publisher": "Essaouira.org",
+    "url": "https://essaouira.org/en/visit/landmarks",
+    "note": "Walk the city ramparts for free. The port bastion is a separate ticketed monument.",
+    "checked": "2026-12-13",
+    "price": "Free"
+  }
+}

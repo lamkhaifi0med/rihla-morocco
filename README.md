@@ -80,6 +80,12 @@ The SDK runs one agent, invokes typed tools, and bounds model turns. Rihla suppl
 
 The supported range is 1–14 days and 1–8 travelers. Each selected city needs at least one day. The solver spreads distinct places across days and prioritizes interests and variety. It suggests up to three visits per day or two on intercity days. Initial schedule construction favors feasible coverage and stated interests. It does not guarantee a globally optimal trip. The rehearsal supports one open cancellation at a time. This app is designed for a trusted local demo and has no account system or commercial booking capability.
 
+## Check missing visitor details
+
+**Check the web** on a scheduled visit uses hosted web search through the configured OpenAI account. This can incur API charges. It sends the venue, city, public Wikidata ID and any reference URL. The result appears with source links and the date of the check. Treat it as research. It cannot change the schedule, admission subtotal or approved trip. The assistant can call the same tool on request. A missing citation or unavailable provider leaves the previous plan intact.
+
+The reviewed extracts in `data/visitor-references.json` include individual source URLs and check dates. For new plans these supplement missing Wikivoyage fields by exact entity ID. Some provide only access rules. Previously saved estimates stay frozen until replanning.
+
 ## Verify
 
 Both the web UI and the agent use the same server geography functions. The web endpoints are `GET /api/places?q=Asilah` and `GET /api/distances?stops=2530335,2557055`. The corresponding read-only agent tools are `search_cities` and `get_route_distances`. Refresh the bundled GeoNames index with `python scripts/import-places.py`. The import retains populated places under country code MA and preserves source IDs. Refresh individual landmark snapshots with `node scripts/import-landmarks.mjs 2549263` or pass multiple GeoNames IDs. The script uses the same provider and filters as the running app. It preserves existing snapshots when a response fails or yields fewer records.

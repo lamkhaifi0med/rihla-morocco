@@ -1,3 +1,4 @@
+import { researchVisit } from "./research";
 import { admissionSummary } from "../domain/visit-rules";
 import { randomUUID } from "node:crypto";
 import { z } from "zod";
@@ -8,6 +9,11 @@ import { outline } from "../domain/catalog";
 import { maxStops } from "../domain/geography";
 
 export const commandSchema = z.discriminatedUnion("action", [
+  z.object({
+    action: z.literal("research"),
+    workspace: z.string(),
+    itemId: z.string().min(1).max(320),
+  }),
   z.object({
     action: z.literal("new"),
     workspace: z.string(),
@@ -138,13 +144,18 @@ export async function act(db: Store, c: Command) {
   }
   const run = randomUUID();
   const request =
-    c.action === "message"
-      ? c.message
-      : c.action === "cancel"
-        ? "Recover from the canceled journey while preserving protected commitments."
-        : c.action === "retry" || c.action === "alternative"
-          ? "Find another feasible option using the current trip and unresolved events."
-          : "Plan my trip using the travel brief.";
+    c.action === "research"
+      ? "Check visitor access, hours and prices for " +
+        ((original.approved ?? original.proposal?.trip)?.items.find(
+          (x) => x.id === c.itemId,
+        )?.title ?? "this visit")
+      : c.action === "message"
+        ? c.message
+        : c.action === "cancel"
+          ? "Recover from the canceled journey while preserving protected commitments."
+          : c.action === "retry" || c.action === "alternative"
+            ? "Find another feasible option using the current trip and unresolved events."
+            : "Plan my trip using the travel brief.";
   const w = db.mutate(id, (state) => {
     if (state.activeRun && Date.now() - state.busySince < 105000)
       throw new Error("Another run is already in progress.");
@@ -187,7 +198,10 @@ export async function act(db: Store, c: Command) {
     let answer: string;
     if (!initialPlan && !w.approved && !w.proposal)
       await session.loadAttractions();
-    if (initialPlan) {
+    if (c.action === "research") {
+      const note = await researchVisit(session, c.itemId);
+      answer = note.text + " " + note.urls.join(" ");
+    } else if (initialPlan) {
       ({ session, answer } = await generateInitialPlan(
         session,
         retryFailedRun,
@@ -231,6 +245,7 @@ export async function act(db: Store, c: Command) {
     }
     db.mutate(id, (current) => {
       requireRun(current, run);
+      if (w.webNotes) current.webNotes = w.webNotes;
       if (session.draft) {
         if (current.version !== session.draft.base)
           throw new Error("The approved version changed during planning.");

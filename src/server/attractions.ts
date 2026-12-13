@@ -1,3 +1,4 @@
+import references from "../../data/visitor-references.json";
 import { z } from "zod";
 import snapshot from "../../data/landmarks.json";
 import cityIndex from "../../data/landmark-index.json";
@@ -146,16 +147,27 @@ async function retrieve(
     places: offline,
   };
 }
+async function withReferences(city: CityPlace, fetcher: typeof fetch) {
+  const result = await retrieve(city, fetcher);
+  const matches = Object.fromEntries(
+    Object.entries(references).filter(([id]) =>
+      result.places.some((p) => p.id === id),
+    ),
+  );
+  return Object.keys(matches).length
+    ? { ...result, references: matches }
+    : result;
+}
 export async function attractions(
   city: CityPlace,
   fetcher: typeof fetch = fetch,
 ): Promise<AttractionSet> {
-  if (fetcher !== fetch) return retrieve(city, fetcher);
+  if (fetcher !== fetch) return withReferences(city, fetcher);
   const saved = cache.get(city.id);
   if (saved && saved.expires > Date.now()) return saved.result;
   const existing = pending.get(city.id);
   if (existing) return existing;
-  const task = retrieve(city, fetcher);
+  const task = withReferences(city, fetcher);
   pending.set(city.id, task);
   try {
     const result = await task;

@@ -113,14 +113,20 @@ export function experiences(
     const windows = arrivalDay ? [900, 1020] : [600, 840, 990];
     return nearby.places.flatMap((place) => {
       const record = visitorInfo(nearby.guide, place.id);
-      const rate = entryRate(record?.price);
+      const reference = nearby.references?.[place.id];
+      const rate = entryRate(record?.price ?? reference?.price);
       const tags = interestsFor(place.name + " " + place.description);
       const interests = tags.filter((t) =>
         b.interests.some((i) => i.toLowerCase().includes(t)),
       );
       return windows.flatMap((start): Item[] => {
         const end = start + 60;
-        const hours = visitHours(record?.hours, date, start, end);
+        const hours = visitHours(
+          record?.hours ?? reference?.hours,
+          date,
+          start,
+          end,
+        );
         if (hours === "closed") return [];
         if (
           b.commitments.some(
@@ -147,6 +153,7 @@ export function experiences(
               interests,
               unit: rate?.unit ?? null,
               ...(record && { revision: nearby.guide!.revision }),
+              ...(reference && { reference: reference.url }),
             },
             source: nearby.source === "Wikidata" ? "LIVE" : "SNAPSHOT",
             basis: rate?.basis ?? "Admission unknown",

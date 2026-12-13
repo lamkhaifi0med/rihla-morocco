@@ -18,7 +18,7 @@
 
 All P0 milestones are implemented. The README contains the startup instructions and a three-minute judging script. The live agent initially selected an activity that conflicted with the match arrival window. The schedule assembler now works over the agent’s retrieved options, and the API returns specific violations for repair. The browser rehearsal also caught a loopback-host normalization issue. A regression test covers the decision route.
 
-Verification includes 36 deterministic and route tests and four opt-in live SDK integration tests. The suite covers planning, timeout recovery, cancellation, sourced geography and landmark lookups, offline distance fallback and persistence of small-town activities.
+Verification includes 38 deterministic and route tests and four opt-in live SDK integration tests. The suite covers planning, timeout recovery, cancellation, sourced geography and landmark lookups, offline distance fallback and persistence of small-town activities.
 
 Normal trips use sourced visits and leave unsupported costs unknown. Simulated transport, rooms and the football fixture are confined to the cancellation rehearsal. Tile and weather providers require a network connection. Accounts, real bookings, official fixtures, payments and additional disruption types are outside this demo. Local QA databases, screenshots and the clean-install check are in the ignored .local directory. The team retains control of external submission.
 

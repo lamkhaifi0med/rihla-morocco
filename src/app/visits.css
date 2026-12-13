@@ -315,3 +315,44 @@
   font-size: 13px;
   color: var(--forest);
 }
+
+.source-note {
+  border-left: 2px solid #ac8c5c;
+  padding: 5px 10px;
+  font-size: 11px;
+  color: var(--muted);
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.source-note b,
+.source-note a {
+  color: var(--forest);
+  font-weight: 600;
+}
+.source-note b {
+  font-size: 13px;
+}
+.visit-body .source-note p {
+  margin: 4px 0;
+  font-size: 13px;
+  white-space: pre-line;
+}
+.web-note {
+  border-color: var(--forest);
+  background: #f1f5eb;
+}
+.web-note small {
+  display: block;
+  margin-top: 4px;
+}
+.check-web {
+  padding: 5px 9px;
+  border: 1px solid #b6c9bf;
+  border-radius: 4px;
+  color: var(--forest);
+  font-weight: 650;
+  font-size: 12px;
+}
+.check-web:hover {
+  background: #eff4ed;
+}

@@ -53,6 +53,7 @@ export interface Item {
     interests: string[];
     unit: number | null;
     revision?: number;
+    reference?: string;
   };
   from?: City;
   venue?: string;
@@ -100,7 +101,21 @@ export interface Message {
   role: "assistant" | "user";
   text: string;
 }
+export interface WebNote {
+  text: string;
+  urls: string[];
+  checked: string;
+}
+export interface VisitorReference {
+  publisher: string;
+  url: string;
+  note: string;
+  checked: string;
+  hours?: string;
+  price?: string;
+}
 export interface Workspace {
+  webNotes?: Record<string, WebNote>;
   placeIds?: number[];
   attractions?: AttractionIndex;
   id: string;
@@ -146,6 +161,7 @@ export interface Landmark {
   lng: number;
 }
 export interface AttractionSet {
+  references?: Record<string, VisitorReference>;
   guide?: VisitGuide;
   retrievedAt?: string;
   source: "Wikidata" | "Wikidata snapshot" | "Unavailable";

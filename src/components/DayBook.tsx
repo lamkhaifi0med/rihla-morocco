@@ -1,4 +1,6 @@
 "use client";
+import reviewed from "../../data/visitor-references.json";
+import type { VisitorReference } from "../domain/model";
 import { useEffect, useState } from "react";
 import {
   ArrowUpRight,
@@ -114,16 +116,19 @@ function Guide({ guide, city }: { guide?: VisitGuide; city: string }) {
 }
 
 export default function DayBook({
+  research,
   view,
   trip,
   date,
   setDate,
 }: {
+  research: (id: string) => Promise<void>;
   view: View;
   trip: Trip;
   date: string;
   setDate: (date: string) => void;
 }) {
+  const [searching, setSearching] = useState("");
   const [expanded, setExpanded] = useState(false);
   const [data, setData] = useState<{ key: string; guides: VisitGuides }>();
   const key = trip.demo ? "" : view.routePlaces.map((p) => p.id).join(",");
@@ -222,6 +227,11 @@ export default function DayBook({
             const fact = stops[i];
             const prev = stops[i - 1];
             const entry = fact && visitorInfo(guide, fact.place.id);
+            const ref =
+              fact &&
+              (view.attractions?.[city]?.references?.[fact.place.id] ??
+                (reviewed as Record<string, VisitorReference>)[fact.place.id]);
+            const note = fact && view.webNotes?.[fact.place.id];
             if (!fact)
               return (
                 <div key={item.id} className="book-transfer">
@@ -255,11 +265,15 @@ export default function DayBook({
                               ? "Listed tour start"
                               : item.visit.hours === "conditional"
                                 ? "Check seasonal exceptions"
-                                : "Hours unverified"}
+                                : ref?.hours
+                                  ? "Check listed hours"
+                                  : "Hours unverified"}
                         </span>
                         <b>
                           {item.cents === null
-                            ? "Entry unknown"
+                            ? ref?.price
+                              ? "Outside estimate"
+                              : "Entry unknown"
                             : item.cents === 0
                               ? "Listed free"
                               : mad(item.cents) + " MAD est."}
@@ -301,7 +315,61 @@ export default function DayBook({
                       <Credit entry={entry} guide={guide} />
                     </>
                   ) : null}
+                  {ref && (
+                    <div className="source-note">
+                      {(ref.hours || ref.price) && (
+                        <b>
+                          {[ref.hours, ref.price].filter(Boolean).join(" · ")}
+                        </b>
+                      )}
+                      <p>{ref.note}</p>
+                      <a href={ref.url} target="_blank" rel="noreferrer">
+                        {ref.publisher} ↗
+                      </a>{" "}
+                      · Checked {ref.checked}
+                    </div>
+                  )}
+                  {note && (
+                    <div className="source-note web-note" role="status">
+                      <b>Web check · {note.checked.slice(0, 10)}</b>
+                      <p>{note.text}</p>
+                      {note.urls.map((url) => (
+                        <a
+                          href={url}
+                          key={url}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {new URL(url).hostname} ↗{" "}
+                        </a>
+                      ))}
+                      <small>
+                        For reference only. Schedule and budget unchanged.
+                      </small>
+                    </div>
+                  )}
                   <div className="visit-links">
+                    {view.online && (
+                      <button
+                        className="check-web"
+                        type="button"
+                        disabled={!!view.activeRun || !!searching}
+                        onClick={async () => {
+                          setSearching(item.id);
+                          try {
+                            await research(item.id);
+                          } finally {
+                            setSearching("");
+                          }
+                        }}
+                      >
+                        {searching === item.id
+                          ? "Checking…"
+                          : note
+                            ? "Recheck web"
+                            : "Check the web"}
+                      </button>
+                    )}
                     <a
                       href={wikidataUrl(fact.place)}
                       target="_blank"
